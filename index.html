@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Jump</title>
+  <script>
+    const urls = [
+      // 海外の人物（23人）
+      "https://ja.wikipedia.org/wiki/ジャン＝ポール・サルトル",
+      "https://ja.wikipedia.org/wiki/ノーマン・メイラー",
+      "https://ja.wikipedia.org/wiki/キャスリーン・レイン",
+      "https://ja.wikipedia.org/wiki/ミルチャ・エリアーデ",
+      "https://ja.wikipedia.org/wiki/アルチュール・ランボー",
+      "https://ja.wikipedia.org/wiki/ピエール・ガスカール",
+      "https://ja.wikipedia.org/wiki/ガリレオ・ガリレイ",
+      "https://ja.wikipedia.org/wiki/ガブリエル・ガルシア＝マルケス",
+      "https://ja.wikipedia.org/wiki/フョードル・ドストエフスキー",
+      "https://ja.wikipedia.org/wiki/ウィリアム・フォークナー",
+      "https://ja.wikipedia.org/wiki/ウィリアム・ブレイク",
+      "https://ja.wikipedia.org/wiki/ダンテ・アリギエーリ",
+      "https://ja.wikipedia.org/wiki/ウィリアム・バトラー・イェイツ",
+      "https://ja.wikipedia.org/wiki/T・S・エリオット",
+      "https://ja.wikipedia.org/wiki/エドワード・サイード",
+      "https://ja.wikipedia.org/wiki/ルイ＝フェルディナン・セリーヌ",
+      "https://ja.wikipedia.org/wiki/シモーヌ・ヴェイユ",
+      "https://ja.wikipedia.org/wiki/バールーフ・デ・スピノザ",
+      "https://ja.wikipedia.org/wiki/トーマス・マン",
+      "https://ja.wikipedia.org/wiki/ジェイムズ・ジョイス",
+      "https://ja.wikipedia.org/wiki/ガストン・バシュラール",
+      "https://ja.wikipedia.org/wiki/ロベルト・ムージル",
+      "https://ja.wikipedia.org/wiki/魯迅",
+
+      // 日本の人物（8人）
+      "https://ja.wikipedia.org/wiki/渡辺一夫",
+      "https://ja.wikipedia.org/wiki/山口昌男",
+      "https://ja.wikipedia.org/wiki/伊丹十三",
+      "https://ja.wikipedia.org/wiki/夏目漱石",
+      "https://ja.wikipedia.org/wiki/小林秀雄",
+      "https://ja.wikipedia.org/wiki/三島由紀夫",
+      "https://ja.wikipedia.org/wiki/横光利一",
+      "https://ja.wikipedia.org/wiki/花田清輝",
+
+      // 古典作品（3作品）
+      "https://ja.wikipedia.org/wiki/源氏物語",
+      "https://ja.wikipedia.org/wiki/好色五人女",
+      "https://ja.wikipedia.org/wiki/枕草子"
+    ];
+
+    const randomUrl = urls[Math.floor(Math.random() * urls.length)];
+    window.location.replace(randomUrl);
+  </script>
+</head>
+<body></body>
+</html>
